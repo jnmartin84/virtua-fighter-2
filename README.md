@@ -4,6 +4,8 @@ Based on reverse-engineering of the Windows PC release of Virtua Fighter 2.
 
 Here's an early Dreamcast-only release candidate for the holidays.
 
+It probably has bugs, don't report them, I'll put up an updated release later on.
+
 Get the Virtua Fighter 2 for Windows PC CD-ROM and the zip file from the link below and you can play on your Dreamcast today.
 
 https://github.com/jnmartin84/virtua-fighter-2/releases/tag/vf2-rc7
